@@ -1,0 +1,121 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+body{
+  overflow-x:none;
+}
+.logo{
+    max-height: 100px;
+    max-width: 200px;
+    width: auto;
+    height: auto;
+}
+.feature img{
+    max-width: 100%;
+    max-height: 100%;
+    width: auto;
+    height: auto;
+}
+.kaka{
+   
+  background-image: 
+  linear-gradient(rgba(200,70,20,0.9), rgba(200,70,20,0.9)),
+  url("./img/bg.png");
+  background-repeat: no-repeat;
+  background-position: right top;
+  background-size: cover;
+
+}
+.product{
+    background-image: url(./img/bg2.png);
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+.feature2{
+    background-image: url(./img/bg3.jpg);
+}
+.but{
+    background-color: #b57749;
+}
+.but:hover{
+    background-color: #ff6900;
+}
+:root{
+  --brown:#b57749;
+}
+.back{
+  background-color:var(--brown);
+}
+.back img{
+  position:absolute;
+  top:0 ;
+  right:10%;
+}
+.box{
+  border: 2px solid var(--brown);
+}
+.Qhead{
+    color:#b57749;
+}
+#v-pills-tab .nav-link {
+  background-color: #b67a47; 
+  color: white;             
+  border-radius: 0;         
+  margin-bottom: 2px;       
+  text-align: left;       
+  border: none;
+}
+.navbar-nav .nav-link:hover {
+    color: #f39200 !important;
+}
+
+.navbar-nav .nav-link.active {
+    color: #f39200 !important;
+}
+
+
+#v-pills-tab .nav-link.active {
+  background-color:#f39200;
+  color: white;
+}
+.bordertag{
+    border: 1px solid black;
+}
+#v-pills-tab .nav-link:hover {
+  background-color:#f39200;
+  color: white;
+}
+
+.season{
+  margin-right: 600px;
+}
+
+.sweet{
+  margin-right: 720px;
+}
+
+@media(max-width:1200px) {
+  .season , .sweet{
+  margin-right: 450px;
+ }
+}
+
+@media(max-width:1000px) {
+  .season , .sweet{
+  margin-right: 300px;
+ }
+}
+
+@media(max-width:776px) {
+  .season , .sweet{
+  margin-right: 100px;
+ }
+}
+
+@media(max-width:500px) {
+  .season , .sweet{
+  margin-right: 0px;
+ }
+}
+
